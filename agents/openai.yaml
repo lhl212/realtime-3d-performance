@@ -1,0 +1,4 @@
+interface:
+  display_name: "Real-Time 3D Performance"
+  short_description: "Plan, build, and optimize real-time 3D assets and scenes"
+  default_prompt: "Use $realtime-3d-performance to plan or improve the performance of this real-time 3D project."
